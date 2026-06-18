@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #eef2f7;
+}
+
+body {
+  min-height: 100vh;
+  color: #111827;
+  background:
+    linear-gradient(180deg, rgba(248, 250, 252, 0.95), rgba(238, 242, 247, 1)),
+    #eef2f7;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
